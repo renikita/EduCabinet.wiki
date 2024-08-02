@@ -1,0 +1,3 @@
+MyStatsBeta is a web application designed to help students and teachers efficiently manage the learning process. The application uses a Java Spring back-end and a Leaf library front-end with Bootstrap for styling. Teachers can create and grade assignments, manage deadlines, and provide feedback. Students can view, submit, and receive grades for their assignments. Additional features include customizable page colors, profile settings, and private messaging for communication. The project is licensed under GPL-3.0.
+
+For more details, visit the [MyStatsBeta GitHub repository](https://github.com/renikita/MyStatsBeta).
